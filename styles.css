@@ -1,0 +1,208 @@
+/* === Base Styles === */
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f5f5f5;
+  color: #1a1a1a;
+  line-height: 1.6;
+}
+
+/* === Header and Navigation === */
+header {
+  background-color: #0078d4;
+  color: #ffffff;
+  padding: 1rem 2rem;
+  text-align: center;
+  position: relative;
+}
+
+nav[role="navigation"] {
+  background-color: #005a9c;
+  padding: 0.5rem 2rem;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+nav a:hover,
+nav a:focus {
+  text-decoration: underline;
+  outline: 2px solid #ffbf47;
+  outline-offset: 2px;
+}
+
+/* Hamburger menu for mobile */
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: #ffffff;
+  cursor: pointer;
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+}
+
+/* === Section Layouts === */
+#about-me,
+#skills,
+#contact {
+  padding: 2rem 1rem;
+  background-color: #ffffff;
+}
+
+#project-filters {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+#project-filters button {
+  margin: 0 0.5rem;
+  padding: 0.5rem 1rem;
+  background-color: #0078d4;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* === Projects Section === */
+#projects {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  padding: 2rem 1rem;
+  background-color: #e6f0fa;
+}
+
+#projects article {
+  background-color: #ffffff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 300px;
+  padding: 1rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+#projects img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* === Skills List with Icons === */
+#skills ul {
+  list-style: none;
+  padding: 0;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+#skills li {
+  position: relative;
+  padding-left: 2rem;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+#skills li::before {
+  content: "✔️";
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 1.2rem;
+  color: #0078d4;
+}
+
+/* === Contact Form === */
+#contact form {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+#contact label {
+  display: block;
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+#contact input,
+#contact textarea {
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 0.25rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+#contact button {
+  margin-top: 1.5rem;
+  background-color: #0078d4;
+  color: #ffffff;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+#contact button:hover,
+#contact button:focus {
+  background-color: #005a9c;
+  outline: 2px solid #ffbf47;
+  outline-offset: 2px;
+}
+
+/* Feedback message styling */
+#form-feedback {
+  margin-top: 1rem;
+  font-weight: bold;
+  color: #d8000c;
+}
+
+#form-feedback.success {
+  color: #0078d4;
+}
+
+/* === Lightbox Modal === */
+.lightbox {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.8);
+  justify-content: center;
+  align-items: center;
+}
+
+.lightbox img {
+  max-width: 90%;
+  max-height: 80%;
+  border-radius: 8px;
+}
+
+.lightbox .close {
+  position: absolute;
+  top: 2rem;
+  right: 2rem

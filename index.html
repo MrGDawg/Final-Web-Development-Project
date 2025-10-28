@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Meta tags for character encoding, responsive layout, and SEO -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A sample semantic HTML page for accessibility and SEO." />
+  <title>Semantic HTML Example</title>
+
+  <!-- Link to external CSS stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Page header with site title and navigation -->
+  <header>
+    <h1>Welcome to My Semantic Page</h1>
+    <nav role="navigation">
+      <!-- Navigation links to page sections -->
+      <ul>
+        <li><a href="#about-me">About Me</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <!-- Hamburger menu for mobile navigation -->
+    <button class="hamburger" aria-label="Toggle navigation menu">☰</button>
+  </header>
+
+  <!-- About Me section -->
+  <section id="about-me">
+    <h2>About Me</h2>
+    <p>Passionate developer focused on accessibility and responsive design.</p>
+  </section>
+
+  <!-- Project filter buttons -->
+  <section id="project-filters">
+    <button onclick="filterProjects('all')">All</button>
+    <button onclick="filterProjects('web')">Web</button>
+    <button onclick="filterProjects('mobile')">Mobile</button>
+  </section>
+
+  <!-- Projects section with filterable articles -->
+  <section id="projects">
+    <article data-category="web">
+      <h3>Web Project</h3>
+      <figure>
+        <img src="web-project.jpg" alt="Web project screenshot" />
+      </figure>
+      <p>Responsive website built with semantic HTML and CSS Grid.</p>
+    </article>
+    <article data-category="mobile">
+      <h3>Mobile Project</h3>
+      <figure>
+        <img src="mobile-project.jpg" alt="Mobile project screenshot" />
+      </figure>
+      <p>Cross-platform mobile app using React Native.</p>
+    </article>
+  </section>
+
+  <!-- Skills section with icon-enhanced list -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML5</li>
+      <li>CSS3</li>
+      <li>JavaScript</li>
+      <li>Accessibility</li>
+    </ul>
+  </section>
+
+  <!-- Contact form with validation and feedback -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form id="contact-form" novalidate>
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" required></textarea>
+
+      <!-- Dynamic feedback message area -->
+      <div id="form-feedback" aria-live="polite"></div>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Lightbox modal for enlarged project images -->
+  <div id="lightbox" class="lightbox">
+    <span class="close" onclick="closeLightbox()">&times;</span>
+    <img id="lightbox-img" src="" alt="Project image" />
+  </div>
+
+  <!-- Link to external JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
